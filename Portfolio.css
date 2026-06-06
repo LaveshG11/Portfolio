@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f3f4f6;
+    font-size: 16px;
+}
+header {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #f2f20f;
+    text-align: center;
+    padding: 2em 0;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 1.2em;
+    margin: 0.5em 0;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+header a:hover {
+    color: #f33636;
+}
+
+nav {
+    background: #1f2937;
+    text-align: center;
+    padding: 0.8em 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+}
+
+.nav-links li a {
+    color: #f3f4f6;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    background: #6a11cb;
+}
+
+.nav-links li a:hover {
+    background: #2575fc;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 2em auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 1.5em;
+    color: #555;
+}
+
+section h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 1em;
+    text-align: center;
+    border-bottom: 2px solid #6a11cb;
+    display: inline-block;
+    padding-bottom: 0.2em;
+    margin-bottom: 1.5em;
+}
+
+#about p {
+    text-align: justify;
+    margin: 1em 0;
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.8;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    color: #fff;
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.project {
+    margin-bottom: 2em;
+    padding: 1.5em;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9fafb;
+}
+
+.project h3 {
+    color: #6a11cb;
+    font-size: 1.8em;
+    margin-bottom: 0.5em;
+}
+
+.project a {
+    color: #2575fc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project a:hover {
+    text-decoration: underline;
+    color: #f093fb;
+}
+
+#contact p {
+    text-align: center;
+    font-size: 1.2em;
+    margin: 1em 0;
+    color: #555;
+}
+
+#contact a {
+    color: #6a11cb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #2575fc;
+}
+
+/* Achievements and Certificates Section */
+.achievements-section {
+    margin-bottom: 2.5em;
+}
+
+.certificates-section {
+    margin-top: 2em;
+}
+
+.section-title {
+    font-size: 1.8em;
+    color: #6a11cb;
+    margin-bottom: 1.2em;
+    border-left: 4px solid #6a11cb;
+    padding-left: 0.8em;
+}
+
+.achievements-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5em;
+}
+
+.achievement-item {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 1.2em;
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.achievement-icon {
+    font-size: 1.8em;
+}
+
+.achievement-text {
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.certificates-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5em;
+}
+
+.certificate-item {
+    padding: 1.5em;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.certificate-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.certificate-item h4 {
+    font-size: 1.4em;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+.certificate-issuer {
+    font-size: 1em;
+    opacity: 0.95;
+    margin-bottom: 0.3em;
+}
+
+.certificate-date {
+    font-size: 0.95em;
+    opacity: 0.85;
+    margin-bottom: 1em;
+}
+
+.certificate-link {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.certificate-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+footer {
+    background: #1f2937;
+    color: #f3f4f6;
+    text-align: center;
+    padding: 1.5em 0;
+    margin-top: 2em;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1em;
+}
